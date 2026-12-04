@@ -616,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/2462-total-cost-to-hire-k-workers) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -709,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sorting
 |  |
