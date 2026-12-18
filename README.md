@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3425-longest-special-path](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3425-longest-special-path) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 | [3515-shortest-path-in-a-weighted-tree](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3515-shortest-path-in-a-weighted-tree) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3225-maximum-score-from-grid-operations](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3225-maximum-score-from-grid-operations) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3665-twisted-mirror-path-count) |
@@ -1029,6 +1031,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3225-maximum-score-from-grid-operations](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3225-maximum-score-from-grid-operations) |
 | [3364-minimum-positive-sum-subarray](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3425-longest-special-path](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3425-longest-special-path) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3903-smallest-stable-index-i](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3904-smallest-stable-index-ii) |
@@ -1259,4 +1262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
