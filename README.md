@@ -368,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1233,6 +1234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
