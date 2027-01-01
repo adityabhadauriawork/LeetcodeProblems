@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0875-koko-eating-bananas) |
@@ -1108,6 +1109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/adityabhadauriawork/LeetcodeProblems/tree/master/0374-guess-number-higher-or-lower) |
 ## Combinatorics
 |  |
